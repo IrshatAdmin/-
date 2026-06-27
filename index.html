@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Башкирский архитектурно-строительный колледж (БАСК) в Уфе — современное образование для строителей и архитекторов будущего." />
+  <title>БАСК — Башкирский архитектурно-строительный колледж · Уфа</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Unbounded:wght@500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E🏛️%3C/text%3E%3C/svg%3E" />
+</head>
+<body>
+  <!-- Animated background -->
+  <div class="bg-grid" aria-hidden="true"></div>
+  <div class="bg-glow bg-glow--1" aria-hidden="true"></div>
+  <div class="bg-glow bg-glow--2" aria-hidden="true"></div>
+
+  <!-- Header -->
+  <header class="header" id="header">
+    <a href="#hero" class="brand">
+      <span class="brand__mark">БАСК</span>
+      <span class="brand__sub">Уфа · с 1955</span>
+    </a>
+    <nav class="nav" id="nav">
+      <a href="#about" class="nav__link">О колледже</a>
+      <a href="#programs" class="nav__link">Специальности</a>
+      <a href="#stats" class="nav__link">Цифры</a>
+      <a href="#campus" class="nav__link">Кампус</a>
+      <a href="#admission" class="nav__link">Поступление</a>
+      <a href="#contacts" class="nav__link">Контакты</a>
+    </nav>
+    <div class="header__actions">
+      <a href="#admission" class="btn btn--primary btn--sm">Подать заявку</a>
+      <button class="burger" id="burger" aria-label="Меню">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero" id="hero">
+      <div class="hero__inner">
+        <div class="hero__badge reveal">
+          <span class="dot"></span> Приём 2026 открыт
+        </div>
+        <h1 class="hero__title reveal">
+          Строим будущее<br />
+          <span class="grad-text">вместе с вами</span>
+        </h1>
+        <p class="hero__lead reveal">
+          Башкирский архитектурно-строительный колледж — это современное
+          среднее профессиональное образование, реальная практика и путь
+          в профессию мечты в самом сердце Уфы.
+        </p>
+        <div class="hero__cta reveal">
+          <a href="#admission" class="btn btn--primary">Поступить в БАСК <span class="arr">→</span></a>
+          <a href="#programs" class="btn btn--ghost">Смотреть специальности</a>
+        </div>
+        <div class="hero__mini reveal">
+          <div class="mini-stat"><b>9</b><span>специальностей</span></div>
+          <div class="mini-stat"><b>4500+</b><span>выпускников</span></div>
+          <div class="mini-stat"><b>92%</b><span>трудоустройство</span></div>
+        </div>
+      </div>
+      <div class="hero__visual reveal">
+        <div class="card-3d" id="card3d">
+          <div class="card-3d__glow"></div>
+          <div class="card-3d__content">
+            <span class="card-3d__tag">Диплом гос. образца</span>
+            <div class="blueprint">
+              <svg viewBox="0 0 200 200" class="blueprint__svg">
+                <defs>
+                  <linearGradient id="lg" x1="0" y1="0" x2="1" y2="1">
+                    <stop offset="0" stop-color="#7c5cff"/>
+                    <stop offset="1" stop-color="#23d5ab"/>
+                  </linearGradient>
+                </defs>
+                <polyline class="draw" points="20,170 20,80 60,50 100,80 100,170" fill="none" stroke="url(#lg)" stroke-width="2.5"/>
+                <polyline class="draw" points="100,170 100,60 150,30 180,60 180,170" fill="none" stroke="url(#lg)" stroke-width="2.5"/>
+                <line class="draw" x1="10" y1="170" x2="195" y2="170" stroke="url(#lg)" stroke-width="2.5"/>
+                <rect class="draw" x="38" y="110" width="20" height="20" fill="none" stroke="url(#lg)" stroke-width="1.5"/>
+                <rect class="draw" x="62" y="110" width="20" height="20" fill="none" stroke="url(#lg)" stroke-width="1.5"/>
+                <rect class="draw" x="130" y="90" width="20" height="20" fill="none" stroke="url(#lg)" stroke-width="1.5"/>
+              </svg>
+            </div>
+            <div class="card-3d__foot">
+              <span>БАСК · Уфа</span>
+              <span class="card-3d__pulse">● в эфире</span>
+            </div>
+          </div>
+        </div>
+      </div>
+      <a href="#about" class="scroll-hint" aria-label="Прокрутить вниз">
+        <span></span>
+      </a>
+    </section>
+
+    <!-- Marquee -->
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee__track">
+        <span>АРХИТЕКТУРА</span><span>•</span><span>СТРОИТЕЛЬСТВО</span><span>•</span>
+        <span>ДИЗАЙН</span><span>•</span><span>ИНЖЕНЕРИЯ</span><span>•</span>
+        <span>ГЕОДЕЗИЯ</span><span>•</span><span>BIM-ТЕХНОЛОГИИ</span><span>•</span>
+        <span>АРХИТЕКТУРА</span><span>•</span><span>СТРОИТЕЛЬСТВО</span><span>•</span>
+        <span>ДИЗАЙН</span><span>•</span><span>ИНЖЕНЕРИЯ</span><span>•</span>
+        <span>ГЕОДЕЗИЯ</span><span>•</span><span>BIM-ТЕХНОЛОГИИ</span><span>•</span>
+      </div>
+    </div>
+
+    <!-- About -->
+    <section class="section about" id="about">
+      <div class="section__head reveal">
+        <span class="eyebrow">О колледже</span>
+        <h2 class="section__title">Место, где идеи становятся <span class="grad-text">зданиями</span></h2>
+      </div>
+      <div class="about__grid">
+        <p class="about__lead reveal">
+          Уже почти 70 лет БАСК готовит специалистов, которые строят города
+          Башкортостана и всей России. Мы соединяем классическую инженерную
+          школу с современными цифровыми технологиями проектирования.
+        </p>
+        <div class="features">
+          <article class="feature reveal">
+            <div class="feature__ico">🏗️</div>
+            <h3>Реальная практика</h3>
+            <p>Студенты работают на действующих стройплощадках и в проектных бюро города уже со второго курса.</p>
+          </article>
+          <article class="feature reveal">
+            <div class="feature__ico">💻</div>
+            <h3>Цифровое проектирование</h3>
+            <p>AutoCAD, Revit, ArchiCAD и BIM-моделирование — навыки, которые ждёт рынок труда.</p>
+          </article>
+          <article class="feature reveal">
+            <div class="feature__ico">🤝</div>
+            <h3>Партнёры-работодатели</h3>
+            <p>Ведущие строительные компании региона — наши друзья. Лучших мы трудоустраиваем ещё до выпуска.</p>
+          </article>
+          <article class="feature reveal">
+            <div class="feature__ico">🎓</div>
+            <h3>Путь в вуз</h3>
+            <p>Выпускники продолжают обучение в УГНТУ и УУНиТ по ускоренным программам.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Programs -->
+    <section class="section programs" id="programs">
+      <div class="section__head reveal">
+        <span class="eyebrow">Специальности</span>
+        <h2 class="section__title">Выбери своё <span class="grad-text">направление</span></h2>
+        <p class="section__desc">Очное и заочное обучение на базе 9 и 11 классов. Бюджетные и коммерческие места.</p>
+      </div>
+      <div class="programs__grid">
+        <article class="prog reveal" tabindex="0">
+          <span class="prog__num">01</span>
+          <h3>Архитектура</h3>
+          <p>Проектирование зданий, объёмно-пространственная композиция, история архитектуры.</p>
+          <div class="prog__meta"><span>3 г. 10 мес.</span><span>Бюджет</span></div>
+        </article>
+        <article class="prog reveal" tabindex="0">
+          <span class="prog__num">02</span>
+          <h3>Строительство и эксплуатация зданий</h3>
+          <p>От фундамента до отделки — полный цикл возведения объектов.</p>
+          <div class="prog__meta"><span>3 г. 10 мес.</span><span>Бюджет</span></div>
+        </article>
+        <article class="prog reveal" tabindex="0">
+          <span class="prog__num">03</span>
+          <h3>Дизайн (по отраслям)</h3>
+          <p>Дизайн интерьера и среды, графика, макетирование, 3D-визуализация.</p>
+          <div class="prog__meta"><span>3 г. 10 мес.</span><span>Бюджет</span></div>
+        </article>
+        <article class="prog reveal" tabindex="0">
+          <span class="prog__num">04</span>
+          <h3>Земельно-имущественные отношения</h3>
+          <p>Кадастр, оценка недвижимости, землеустройство и геоинформатика.</p>
+          <div class="prog__meta"><span>2 г. 10 мес.</span><span>Коммерция</span></div>
+        </article>
+        <article class="prog reveal" tabindex="0">
+          <span class="prog__num">05</span>
+          <h3>Монтаж инженерных систем</h3>
+          <p>Отопление, вентиляция, водоснабжение и «умные» инженерные сети.</p>
+          <div class="prog__meta"><span>3 г. 10 мес.</span><span>Бюджет</span></div>
+        </article>
+        <article class="prog reveal" tabindex="0">
+          <span class="prog__num">06</span>
+          <h3>Информационные системы</h3>
+          <p>Программирование, BIM-технологии и цифровизация строительства.</p>
+          <div class="prog__meta"><span>3 г. 10 мес.</span><span>Бюджет</span></div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Stats -->
+    <section class="section stats" id="stats">
+      <div class="stats__inner">
+        <div class="stat reveal">
+          <div class="stat__num" data-count="70">0</div>
+          <div class="stat__label">лет истории</div>
+        </div>
+        <div class="stat reveal">
+          <div class="stat__num" data-count="9">0</div>
+          <div class="stat__label">специальностей</div>
+        </div>
+        <div class="stat reveal">
+          <div class="stat__num" data-count="120" data-suffix="+">0</div>
+          <div class="stat__label">преподавателей</div>
+        </div>
+        <div class="stat reveal">
+          <div class="stat__num" data-count="92" data-suffix="%">0</div>
+          <div class="stat__label">трудоустройство</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Campus -->
+    <section class="section campus" id="campus">
+      <div class="section__head reveal">
+        <span class="eyebrow">Кампус и жизнь</span>
+        <h2 class="section__title">Больше, чем <span class="grad-text">учёба</span></h2>
+      </div>
+      <div class="bento">
+        <div class="bento__item bento__item--big reveal">
+          <div class="bento__label">Мастерские</div>
+          <h3>Современные лаборатории и чертёжные залы</h3>
+          <p>Оборудованные мастерские, компьютерные классы с лицензионным ПО и макетная студия.</p>
+        </div>
+        <div class="bento__item reveal">
+          <div class="bento__label">Спорт</div>
+          <h3>Свой спорткомплекс</h3>
+        </div>
+        <div class="bento__item reveal">
+          <div class="bento__label">Творчество</div>
+          <h3>Студклуб и фестивали</h3>
+        </div>
+        <div class="bento__item bento__item--wide reveal">
+          <div class="bento__label">Общежитие</div>
+          <h3>Комфортное проживание для иногородних студентов</h3>
+          <p>Уютные комнаты, Wi-Fi и всё для учёбы рядом с колледжем.</p>
+        </div>
+        <div class="bento__item reveal">
+          <div class="bento__label">Карьера</div>
+          <h3>Центр трудоустройства</h3>
+        </div>
+      </div>
+    </section>
+
+    <!-- Admission CTA -->
+    <section class="section admission" id="admission">
+      <div class="admission__card reveal">
+        <div class="admission__glow"></div>
+        <div class="admission__content">
+          <span class="eyebrow">Поступление 2026</span>
+          <h2>Сделай первый шаг<br />к профессии</h2>
+          <p>Приём документов с 20 июня. Зачисление — без вступительных экзаменов, по среднему баллу аттестата.</p>
+          <ul class="steps">
+            <li><b>01</b> Подай заявку онлайн или в приёмной комиссии</li>
+            <li><b>02</b> Принеси аттестат и документы</li>
+            <li><b>03</b> Дождись приказа о зачислении</li>
+          </ul>
+          <a href="#contacts" class="btn btn--primary">Оставить заявку <span class="arr">→</span></a>
+        </div>
+        <form class="admission__form" id="form">
+          <h3>Быстрая заявка</h3>
+          <label>Ваше имя
+            <input type="text" name="name" placeholder="Имя Фамилия" required />
+          </label>
+          <label>Телефон
+            <input type="tel" name="phone" placeholder="+7 (___) ___-__-__" required />
+          </label>
+          <label>Специальность
+            <select name="program">
+              <option>Архитектура</option>
+              <option>Строительство и эксплуатация зданий</option>
+              <option>Дизайн</option>
+              <option>Земельно-имущественные отношения</option>
+              <option>Монтаж инженерных систем</option>
+              <option>Информационные системы</option>
+            </select>
+          </label>
+          <button type="submit" class="btn btn--primary btn--full">Отправить заявку</button>
+          <p class="form__note">Нажимая кнопку, вы соглашаетесь на обработку персональных данных.</p>
+        </form>
+      </div>
+    </section>
+
+    <!-- Contacts -->
+    <section class="section contacts" id="contacts">
+      <div class="section__head reveal">
+        <span class="eyebrow">Контакты</span>
+        <h2 class="section__title">Мы ждём <span class="grad-text">именно тебя</span></h2>
+      </div>
+      <div class="contacts__grid">
+        <a class="contact reveal" href="tel:+73472000000">
+          <span class="contact__ico">📞</span>
+          <span class="contact__label">Приёмная комиссия</span>
+          <span class="contact__val">+7 (347) 200‑00‑00</span>
+        </a>
+        <a class="contact reveal" href="mailto:priem@bask-ufa.ru">
+          <span class="contact__ico">✉️</span>
+          <span class="contact__label">Электронная почта</span>
+          <span class="contact__val">priem@bask‑ufa.ru</span>
+        </a>
+        <div class="contact reveal">
+          <span class="contact__ico">📍</span>
+          <span class="contact__label">Адрес</span>
+          <span class="contact__val">г. Уфа, ул. Архитектурная, 1</span>
+        </div>
+        <div class="contact reveal">
+          <span class="contact__ico">🕒</span>
+          <span class="contact__label">Режим работы</span>
+          <span class="contact__val">Пн–Пт · 9:00–17:00</span>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="footer__top">
+      <div class="footer__brand">
+        <span class="brand__mark">БАСК</span>
+        <p>Башкирский архитектурно‑строительный колледж. Строим будущее с 1955 года.</p>
+      </div>
+      <nav class="footer__nav">
+        <a href="#about">О колледже</a>
+        <a href="#programs">Специальности</a>
+        <a href="#admission">Поступление</a>
+        <a href="#contacts">Контакты</a>
+      </nav>
+    </div>
+    <div class="footer__bottom">
+      <span>© 2026 БАСК · Уфа. Все права защищены.</span>
+      <span>Сделано с ❤️ для будущих строителей</span>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
